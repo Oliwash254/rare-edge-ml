@@ -1,0 +1,5 @@
+.env
+__pycache__/
+.vscode/
+*.pyc
+api_scores_cache.json
